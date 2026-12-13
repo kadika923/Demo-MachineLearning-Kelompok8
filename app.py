@@ -13,7 +13,7 @@ from sklearn.neighbors import KNeighborsClassifier
 from sklearn.preprocessing import MinMaxScaler
 
 DATA = Path(__file__).parent / "data"
-st.set_page_config(page_title="Demo Machine Learning", page_icon="📊", layout="wide")
+st.set_page_config(page_title="Demo Machine Learning", layout="wide")
 
 
 def cari_file(nama):
@@ -101,10 +101,10 @@ def latih(algo, dataset, rasio):
 
 
 # ------------------------------- tampilan -------------------------------
-st.title("📊 Demo Machine Learning")
+st.title("Demo Machine Learning")
 st.caption("Kelompok 8 · Regresi Linear, K-Nearest Neighbors, dan Naive Bayes")
 
-tab_reg, tab_knn, tab_nb = st.tabs(["📈 Regresi Linear", "🎯 KNN", "🧮 Naive Bayes"])
+tab_reg, tab_knn, tab_nb = st.tabs(["Regresi Linear", "KNN", "Naive Bayes"])
 
 
 def halaman(algo, tab):
