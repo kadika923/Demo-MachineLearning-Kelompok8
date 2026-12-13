@@ -24,8 +24,3 @@ KNN dan Naive Bayes memakai tiga skenario pembagian data: 80:20, 70:30, dan 60:4
 
     pip install -r requirements.txt
     streamlit run app.py
-
-## Anggota
-
-- Andhika Helga Pratama
-- Raditya Pandu
